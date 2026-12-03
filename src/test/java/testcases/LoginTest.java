@@ -23,6 +23,7 @@ import utils.UtilitiesClass;
 
 public class LoginTest extends Base {
 
+	//GOLBAL VARIABLES
 	Homepage homepage;
 	LoginPage loginPage;
 	AccountPage accountPage;
