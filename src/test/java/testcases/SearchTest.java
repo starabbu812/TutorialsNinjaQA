@@ -15,7 +15,7 @@ import pages.SearchPage;
 
 public class SearchTest extends Base {
 
-	//updated comment
+	//updated comment-Added more details
 	Homepage homepage;
 	SearchPage searchPage;
 
